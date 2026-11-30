@@ -1,6 +1,6 @@
 # Python Practising Projects
 
-A collection of 7 beginner-friendly Python projects built to practise Python programming, problem-solving, file handling, data analysis, and GUI development.
+A collection of 8 beginner-friendly Python projects built to practise Python programming, problem-solving, file handling, data analysis, GUI development, and web scraping.
 
 ## Projects
 
@@ -13,6 +13,7 @@ A collection of 7 beginner-friendly Python projects built to practise Python pro
 | 5 | Sales Report from Excel | Analyse sales by product, month, and city; export an Excel report with charts | Python, Pandas, OpenPyXL |
 | 6 | File Organizer | Organize files into folders based on file extensions | Python, OS, Pathlib, Shutil |
 | 7 | Expense Tracker | Record expenses and view totals, categories, and charts | Python, Pandas, Matplotlib |
+| 8 | Web Scraping into Excel | Scrape book names, prices, and ratings from all website pages and save data into Excel | Python, Requests, BeautifulSoup, Pandas, OpenPyXL |
 
 ## Folder Structure
 
@@ -26,6 +27,7 @@ Practising-Projects/
 ├── 05_Sales-Report-from-Excel/
 ├── 06_File-Organizer/
 ├── 07_Expense-Tracker/
+├── 08_Web-Scraping-Excel/
 │
 ├── Archive/
 ├── .gitignore
@@ -37,7 +39,7 @@ Practising-Projects/
 
 - Python 3.10 or later recommended
 - VS Code (recommended)
-- Required Python packages listed in `requirements.txt`
+- Required Python packages listed in project requirements files
 
 ## Installation
 
@@ -52,6 +54,12 @@ Install the required packages:
 
 ```bash
 pip install -r requirements.txt
+```
+
+For Web Scraping project, install its specific dependencies:
+
+```bash
+pip install -r .\08_Web-Scraping-Excel\requirements.txt
 ```
 
 ## How to Run
@@ -110,6 +118,14 @@ python .\06_File-Organizer\file_organizer.py
 python .\07_Expense-Tracker\expense_tracker.py
 ```
 
+### 8. Web Scraping into Excel
+
+```bash
+python .\08_Web-Scraping-Excel\web_scraper.py
+```
+
+This project collects book names, prices, and ratings from Books to Scrape and saves the results in `books_data.xlsx`.
+
 ## Skills Practised
 
 - Python fundamentals and functions
@@ -121,6 +137,8 @@ python .\07_Expense-Tracker\expense_tracker.py
 - Data analysis using Pandas
 - Excel file handling using OpenPyXL
 - Data visualization using Matplotlib
+- Web scraping using Requests and BeautifulSoup
+- HTML parsing and pagination
 - Working with folders and files
 - Git and GitHub basics
 
