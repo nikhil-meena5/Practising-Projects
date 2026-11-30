@@ -1,9 +1,9 @@
-Archive/
 __pycache__/
 *.py[cod]
 .env
 .venv/
 venv/
+Archive/
 
 # Private personal data
 expenses.local.csv
