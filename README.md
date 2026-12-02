@@ -1,6 +1,6 @@
 # Python Practising Projects
 
-A collection of 8 beginner-friendly Python projects built to practise Python programming, problem-solving, file handling, data analysis, GUI development, and web scraping.
+A collection of 9 beginner-friendly Python projects built to practise Python programming, problem-solving, file handling, data analysis, GUI development, web scraping, and database management using SQLite.
 
 ## Projects
 
@@ -14,6 +14,7 @@ A collection of 8 beginner-friendly Python projects built to practise Python pro
 | 6 | File Organizer | Organize files into folders based on file extensions | Python, OS, Pathlib, Shutil |
 | 7 | Expense Tracker | Record expenses and view totals, categories, and charts | Python, Pandas, Matplotlib |
 | 8 | Web Scraping into Excel | Scrape book names, prices, and ratings from all website pages and save data into Excel | Python, Requests, BeautifulSoup, Pandas, OpenPyXL |
+| 9 | Employee Database Management System | Add, search, update, delete, and manage employee records using SQLite; export employee data to Excel and calculate department-wise average salaries | Python, SQLite, Pandas, OpenPyXL |
 
 ## Folder Structure
 
@@ -28,6 +29,7 @@ Practising-Projects/
 ├── 06_File-Organizer/
 ├── 07_Expense-Tracker/
 ├── 08_Web-Scraping-Excel/
+├── 09_Employee-Database/
 │
 ├── Archive/
 ├── .gitignore
@@ -60,6 +62,12 @@ For Web Scraping project, install its specific dependencies:
 
 ```bash
 pip install -r .\08_Web-Scraping-Excel\requirements.txt
+```
+
+For Employee Database project, install its specific dependencies:
+
+```bash
+pip install -r .\09_Employee-Database\requirements.txt
 ```
 
 ## How to Run
@@ -126,6 +134,14 @@ python .\08_Web-Scraping-Excel\web_scraper.py
 
 This project collects book names, prices, and ratings from Books to Scrape and saves the results in `books_data.xlsx`.
 
+### 9. Employee Database Management System
+
+```bash
+python .\09_Employee-Database\employee_database.py
+```
+
+This project uses SQLite to store and manage employee records. It supports adding employees, searching by name, updating salaries, deleting records, listing all employees, exporting data to Excel, and calculating department-wise average salaries.
+
 ## Skills Practised
 
 - Python fundamentals and functions
@@ -139,6 +155,8 @@ This project collects book names, prices, and ratings from Books to Scrape and s
 - Data visualization using Matplotlib
 - Web scraping using Requests and BeautifulSoup
 - HTML parsing and pagination
+- Database management using SQLite
+- SQL operations: CREATE, INSERT, SELECT, UPDATE, DELETE, GROUP BY, AVG()
 - Working with folders and files
 - Git and GitHub basics
 
