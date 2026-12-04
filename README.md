@@ -1,6 +1,6 @@
 # Python Practising Projects
 
-A collection of 9 beginner-friendly Python projects built to practise Python programming, problem-solving, file handling, data analysis, GUI development, web scraping, and database management using SQLite.
+A collection of 10 beginner-friendly Python projects built to practise Python programming, problem-solving, file handling, data analysis, GUI development, web scraping, database management, and workflow automation.
 
 ## Projects
 
@@ -15,6 +15,7 @@ A collection of 9 beginner-friendly Python projects built to practise Python pro
 | 7 | Expense Tracker | Record expenses and view totals, categories, and charts | Python, Pandas, Matplotlib |
 | 8 | Web Scraping into Excel | Scrape book names, prices, and ratings from all website pages and save data into Excel | Python, Requests, BeautifulSoup, Pandas, OpenPyXL |
 | 9 | Employee Database Management System | Add, search, update, delete, and manage employee records using SQLite; export employee data to Excel and calculate department-wise average salaries | Python, SQLite, Pandas, OpenPyXL |
+| 10 | Team Automation | Automate multiple team Excel files, merge sales data, and generate consolidated weekly reports with charts | Python, Pandas, OpenPyXL, Matplotlib |
 
 ## Folder Structure
 
@@ -30,6 +31,13 @@ Practising-Projects/
 ├── 07_Expense-Tracker/
 ├── 08_Web-Scraping-Excel/
 ├── 09_Employee-Database/
+├── 10_Team-Automation/
+│   ├── input_files/
+│   ├── output/
+│   ├── generate_sample_data.py
+│   ├── team_automation.py
+│   ├── requirements.txt
+│   └── README.md
 │
 ├── Archive/
 ├── .gitignore
@@ -52,22 +60,28 @@ git clone https://github.com/nikhil-meena5/Practising-Projects.git
 cd Practising-Projects
 ```
 
-Install the required packages:
+Install the root requirements:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-For Web Scraping project, install its specific dependencies:
+For Web Scraping project:
 
-```bash
+```powershell
 pip install -r .\08_Web-Scraping-Excel\requirements.txt
 ```
 
-For Employee Database project, install its specific dependencies:
+For Employee Database project:
 
-```bash
+```powershell
 pip install -r .\09_Employee-Database\requirements.txt
+```
+
+For Team Automation project:
+
+```powershell
+pip install -r .\10_Team-Automation\requirements.txt
 ```
 
 ## How to Run
@@ -142,6 +156,47 @@ python .\09_Employee-Database\employee_database.py
 
 This project uses SQLite to store and manage employee records. It supports adding employees, searching by name, updating salaries, deleting records, listing all employees, exporting data to Excel, and calculating department-wise average salaries.
 
+### 10. Team Automation
+
+First, navigate to the project folder:
+
+```powershell
+Set-Location .\10_Team-Automation
+```
+
+Generate sample Excel files:
+
+```powershell
+py generate_sample_data.py
+```
+
+Run the automation script:
+
+```powershell
+py team_automation.py
+```
+
+The project processes multiple team Excel files, validates and combines sales records, calculates total sales, and generates a consolidated weekly report.
+
+The generated report is saved at:
+
+`output/Weekly_Team_Report.xlsx`
+
+The Excel report contains:
+
+1. Summary
+2. Combined Data
+3. Product Report
+4. City Report
+5. Monthly Report
+6. Team Report
+
+Return to the main repository folder:
+
+```powershell
+Set-Location ..
+```
+
 ## Skills Practised
 
 - Python fundamentals and functions
@@ -158,6 +213,8 @@ This project uses SQLite to store and manage employee records. It supports addin
 - Database management using SQLite
 - SQL operations: CREATE, INSERT, SELECT, UPDATE, DELETE, GROUP BY, AVG()
 - Working with folders and files
+- Excel automation and report generation
+- Data cleaning, validation, and merging
 - Git and GitHub basics
 
 ## Author
